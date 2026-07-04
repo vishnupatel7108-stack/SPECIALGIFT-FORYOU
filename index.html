@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Someone Very Special ❤️</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Premium Typography via Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Cinematic Background Elements -->
+    <div class="animated-bg">
+        <div class="glowing-circle circle-1"></div>
+        <div class="glowing-circle circle-2"></div>
+        <div class="hearts-container" id="hearts-container"></div>
+    </div>
+
+    <!-- 1. LOADER SCREEN -->
+    <section class="screen active" id="loader-screen">
+        <div class="loader-content">
+            <h2 class="loader-text">Someone Special Has Sent You Something ❤️</h2>
+            <div class="heart-loader">
+                <div class="heart-shape"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. WELCOME SCREEN -->
+    <section class="screen hidden" id="welcome-screen">
+        <div class="glass-card welcome-card">
+            <h1 class="main-title">For Someone Very Special</h1>
+            <h2 class="romantic-name">Manshi ❤️</h2>
+            
+            <div class="profile-container">
+                <div class="profile-placeholder">❤️</div>
+            </div>
+
+            <div class="dedication">
+                <span class="from"><strong>From:</strong> Mahipal ❤️</span>
+                <span class="to"><strong>To:</strong> Manshi ❤️</span>
+            </div>
+
+            <button class="premium-btn" id="open-heart-btn">Open My Heart ❤️</button>
+        </div>
+    </section>
+
+    <!-- 3. ROMANTIC LETTER SCREEN -->
+    <section class="screen hidden" id="letter-screen">
+        <div class="glass-card letter-card">
+            <div class="typewriter-container">
+                <p id="typewriter-text" class="romantic-prose"></p>
+            </div>
+            <button class="premium-btn hidden" id="letter-next-btn">Next ❤️</button>
+        </div>
+    </section>
+
+    <!-- 4. MEMORY GALLERY SCREEN -->
+    <section class="screen hidden" id="gallery-screen">
+        <div class="container">
+            <h2 class="section-title">Our Beautiful Stories ❤️</h2>
+            <div class="gallery-grid">
+                <div class="memory-card">
+                    <div class="memory-img-box img-1"><span>✨ The Day We Met</span></div>
+                </div>
+                <div class="memory-card">
+                    <div class="memory-img-box img-2"><span>💭 Beautiful Late Night Talks</span></div>
+                </div>
+                <div class="memory-card">
+                    <div class="memory-img-box img-3"><span>🎵 Every Song Reminds Me Of You</span></div>
+                </div>
+                <div class="memory-card">
+                    <div class="memory-img-box img-4"><span>🌟 Making Eternal Promises</span></div>
+                </div>
+                <div class="memory-card">
+                    <div class="memory-img-box img-5"><span>💫 Your Precious Laughs</span></div>
+                </div>
+                <div class="memory-card">
+                    <div class="memory-img-box img-6"><span>💝 Our Golden Future Together</span></div>
+                </div>
+            </div>
+            <button class="premium-btn" id="gallery-next-btn">Continue ❤️</button>
+        </div>
+    </section>
+
+    <!-- 5. REASONS SECTION -->
+    <section class="screen hidden" id="reasons-screen">
+        <div class="container">
+            <h2 class="section-title">Reasons Why I Love You ✨</h2>
+            <div class="reasons-grid">
+                <div class="glass-card reason-card">
+                    <div class="reason-icon">😊</div>
+                    <h3>Your Smile</h3>
+                </div>
+                <div class="glass-card reason-card">
+                    <div class="reason-icon">❤️</div>
+                    <h3>Your Kind Heart</h3>
+                </div>
+                <div class="glass-card reason-card">
+                    <div class="reason-icon">👀</div>
+                    <h3>Your Beautiful Eyes</h3>
+                </div>
+                <div class="glass-card reason-card">
+                    <div class="reason-icon">🌹</div>
+                    <h3>Your Caring Nature</h3>
+                </div>
+                <div class="glass-card reason-card">
+                    <div class="reason-icon">💕</div>
+                    <h3>Your Innocence</h3>
+                </div>
+                <div class="glass-card reason-card">
+                    <div class="reason-icon">☀️</div>
+                    <h3>Your Presence Makes Me Happy</h3>
+                </div>
+            </div>
+            <button class="premium-btn" id="reasons-next-btn">And Now... 🌹</button>
+        </div>
+    </section>
+
+    <!-- 6. PROPOSAL SECTION -->
+    <section class="screen hidden" id="proposal-screen">
+        <div class="glass-card proposal-card">
+            <div class="big-heart-container">
+                <div class="pulsing-heart">❤️</div>
+            </div>
+            <h2 class="proposal-title">Will You Be Mine Forever?</h2>
+            
+            <div class="proposal-actions">
+                <button class="proposal-btn yes-btn" id="yes-btn">YES ❤️</button>
+                <button class="proposal-btn no-btn" id="no-btn">NO 😅</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. SUCCESS SCREEN -->
+    <section class="screen hidden" id="success-screen">
+        <canvas id="celebration-canvas"></canvas>
+        <div class="glass-card success-card">
+            <h1 class="success-title">She Said YES ❤️</h1>
+            <h2 class="couple-names">Mahipal ❤️ Manshi</h2>
+            
+            <div class="final-message">
+                <p>From today...</p>
+                <p>every sunrise,</p>
+                <p>every smile,</p>
+                <p>every heartbeat,</p>
+                <p>belongs to our beautiful story.</p>
+                <p class="signature">I Love You Forever ❤️</p>
+            </div>
+            
+            <button class="restart-btn" id="restart-btn">Restart Journey ✨</button>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
